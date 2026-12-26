@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2239-find-closest-number-to-zero](https://github.com/vinitrajak2026/LeetCode-Solutions/tree/master/2239-find-closest-number-to-zero) |
 | [2596-check-knight-tour-configuration](https://github.com/vinitrajak2026/LeetCode-Solutions/tree/master/2596-check-knight-tour-configuration) |
 | [3193-count-the-number-of-inversions](https://github.com/vinitrajak2026/LeetCode-Solutions/tree/master/3193-count-the-number-of-inversions) |
+| [3842-toggle-light-bulbs](https://github.com/vinitrajak2026/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/vinitrajak2026/LeetCode-Solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2073-time-needed-to-buy-tickets](https://github.com/vinitrajak2026/LeetCode-Solutions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2596-check-knight-tour-configuration](https://github.com/vinitrajak2026/LeetCode-Solutions/tree/master/2596-check-knight-tour-configuration) |
+| [3842-toggle-light-bulbs](https://github.com/vinitrajak2026/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -140,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/vinitrajak2026/LeetCode-Solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/vinitrajak2026/LeetCode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/vinitrajak2026/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
+| [3842-toggle-light-bulbs](https://github.com/vinitrajak2026/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -150,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/vinitrajak2026/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/vinitrajak2026/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0912-sort-an-array](https://github.com/vinitrajak2026/LeetCode-Solutions/tree/master/0912-sort-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/vinitrajak2026/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Union-Find
 |  |
 | ------- |
